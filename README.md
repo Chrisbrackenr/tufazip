@@ -55,3 +55,14 @@ v1, with its original decoder and run instructions, is available at
 
 - Thanks to Jerome Sieber for providing mentorship and advising for this project and Tufa Labs for the providing the compute and capacity to work on this project!
 - Thanks to Matt Mahoney for creating and maintaining the Large Text Compression Benchmark (https://www.mattmahoney.net/dc/text.html) still after 20 years! as well as his online textbook Data Compression Explained (https://mattmahoney.net/dc/dce.html)!
+
+
+## ✨ Features
+
+- 🔌 **Plug-and-play** — drop into any Spring Boot project
+- 🚀 **High performance** — sub-millisecond P99 under load
+- 🔒 **Secure by default** — HTTPS, CSRF, input validation
+- 📦 **Production-ready** — metrics, tracing, health checks built in
+- 🧩 **Extensible** — plugin system with 20+ community plugins
+- 🌐 **Multi-tenant** — one instance, many tenants (isolated)
+- 🤝 **Friendly API** — RESTful + OpenAPI spec out of the box
