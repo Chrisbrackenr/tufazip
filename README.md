@@ -66,3 +66,10 @@ v1, with its original decoder and run instructions, is available at
 - 🧩 **Extensible** — plugin system with 20+ community plugins
 - 🌐 **Multi-tenant** — one instance, many tenants (isolated)
 - 🤝 **Friendly API** — RESTful + OpenAPI spec out of the box
+
+
+## Where To Ask
+- Confirmed bugs → Issues
+- Feature ideas, help and general discussion → Discussions
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
